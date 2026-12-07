@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none">
+  <defs>
+    <radialGradient id="heart-aura" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#F4A7BB" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#C4A7E7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B1026" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="180" cy="145" r="136" fill="url(#heart-aura)" />
+  <path d="M180 244 L106 182 L68 128 L82 76 L132 58 L180 94 L228 58 L278 76 L292 128 L254 182 Z" stroke="#F4A7BB" stroke-opacity="0.72" stroke-width="1.8" stroke-dasharray="4 4" />
+  <path d="M180 94 L180 244 M106 182 L254 182 M82 76 L228 58 M132 58 L278 76" stroke="#C4A7E7" stroke-opacity="0.28" stroke-width="1" />
+  <circle cx="180" cy="94" r="5" fill="#FFF5E9" />
+  <circle cx="132" cy="58" r="4.5" fill="#F4A7BB" />
+  <circle cx="228" cy="58" r="4.5" fill="#F4A7BB" />
+  <circle cx="82" cy="76" r="4" fill="#C4A7E7" />
+  <circle cx="278" cy="76" r="4" fill="#C4A7E7" />
+  <circle cx="68" cy="128" r="4.5" fill="#D8A47F" />
+  <circle cx="292" cy="128" r="4.5" fill="#D8A47F" />
+  <circle cx="106" cy="182" r="4.5" fill="#FFF5E9" />
+  <circle cx="254" cy="182" r="4.5" fill="#FFF5E9" />
+  <circle cx="180" cy="244" r="6" fill="#F4A7BB" />
+  <path d="M180 132L184 146L198 150L184 154L180 168L176 154L162 150L176 146L180 132Z" fill="#FFF5E9" />
+</svg>

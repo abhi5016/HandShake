@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" fill="none">
+  <defs>
+    <linearGradient id="env-base" x1="24" y1="36" x2="256" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#24153E" />
+      <stop offset="100%" stop-color="#140D2A" />
+    </linearGradient>
+    <linearGradient id="env-flap" x1="24" y1="36" x2="140" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#382058" />
+      <stop offset="100%" stop-color="#22143A" />
+    </linearGradient>
+    <radialGradient id="wax-seal" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#F4A7BB" />
+      <stop offset="65%" stop-color="#D8A47F" />
+      <stop offset="100%" stop-color="#A86D52" />
+    </radialGradient>
+  </defs>
+  <rect x="24" y="36" width="232" height="140" rx="14" fill="url(#env-base)" stroke="#C4A7E7" stroke-opacity="0.38" stroke-width="1.5" />
+  <path d="M26 172L116 106M254 172L164 106" stroke="#C4A7E7" stroke-opacity="0.22" stroke-width="1.5" />
+  <path d="M26 42L140 124L254 42" fill="url(#env-flap)" stroke="#D8A47F" stroke-opacity="0.4" stroke-width="1.5" />
+  <circle cx="140" cy="116" r="18" fill="url(#wax-seal)" stroke="#FFF5E9" stroke-opacity="0.6" stroke-width="1.2" />
+  <path d="M140 106L142.3 113.7L150 116L142.3 118.3L140 126L137.7 118.3L130 116L137.7 113.7L140 106Z" fill="#FFF5E9" />
+  <circle cx="52" cy="24" r="1.5" fill="#FFF5E9" opacity="0.8" />
+  <circle cx="228" cy="22" r="1.8" fill="#F4A7BB" opacity="0.85" />
+</svg>

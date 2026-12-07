@@ -1,0 +1,19 @@
+run = "npm run dev"
+entrypoint = "src/main.tsx"
+modules = ["nodejs-22", "web"]
+
+[nix]
+channel = "stable-24_11"
+
+[deployment]
+deploymentTarget = "static"
+build = ["npm", "run", "build"]
+publicDir = "dist"
+
+[[ports]]
+localPort = 5173
+externalPort = 80
+
+[[ports]]
+localPort = 4173
+externalPort = 4173
