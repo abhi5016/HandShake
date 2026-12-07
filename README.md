@@ -131,5 +131,3 @@ npm run test:e2e   # Runs Playwright end-to-end & viewport QA suite
 ---
 
 **Author:** Abhishek
-#   H a n d S h a k e  
- 
